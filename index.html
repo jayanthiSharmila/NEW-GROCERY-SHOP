@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FreshMart Grocery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f7fff7;
+            color: #333;
+        }
+        header {
+            background: #2d6a4f;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .banner {
+            width: 100%;
+            height: 300px;
+            background: url("images/grocery-banner.jpg") no-repeat center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2em;
+            font-weight: bold;
+            color: white;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+        }
+        section {
+            padding: 30px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .products {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .product {
+            flex: 1 1 220px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            background: #fff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .offers ul {
+            list-style-type: square;
+        }
+        footer {
+            background: #2d6a4f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        form {
+            background: #e9f5e9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            margin: 8px 0;
+        }
+        input[type="text"], input[type="email"], textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        input[type="submit"] {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #2d6a4f;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background: #1b4332;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🥬 FreshMart Grocery</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#offers">Special Offers</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <div class="banner">
+        Fresh & Healthy Groceries
+    </div>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Welcome to <strong>FreshMart Grocery</strong> – your neighborhood shop for fresh fruits, vegetables, grains, dairy, and daily essentials. 
+        We pride ourselves on quality, freshness, and affordable prices for every family.</p>
+    </section>
+
+    <!-- Products -->
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="products">
+            <div class="product">
+                <img src="images/fruits.jpg" alt="Fresh Fruits">
+                <h3>Fresh Fruits</h3>
+                <p>Organic seasonal fruits.</p>
+            </div>
+            <div class="product">
+                <img src="images/vegetables.jpg" alt="Vegetables">
+                <h3>Vegetables</h3>
+                <p>Farm fresh green veggies.</p>
+            </div>
+            <div class="product">
+                <img src="images/grains.jpg" alt="Grains">
+                <h3>Grains</h3>
+                <p>Rice, wheat, pulses & more.</p>
+            </div>
+            <div class="product">
+                <img src="images/dairy.jpg" alt="Dairy Products">
+                <h3>Dairy Products</h3>
+                <p>Milk, cheese, butter & curd.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers -->
+    <section id="offers" class="offers">
+        <h2>Special Offers</h2>
+        <ul>
+            <li>Buy 1 Get 1 Free on Apples 🍎</li>
+            <li>10% off on Organic Vegetables 🥦</li>
+            <li>Free Delivery on Orders above ₹500 🚚</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <label>Name:
+                <input type="text" name="name" required>
+            </label>
+            <label>Email:
+                <input type="email" name="email" required>
+            </label>
+            <label>Message:
+                <textarea name="message" rows="4"></textarea>
+            </label>
+
+            <p><strong>How did you hear about us?</strong></p>
+            <label><input type="radio" name="source" value="walkin"> Walk-in</label>
+            <label><input type="radio" name="source" value="friend"> Friend</label>
+            <label><input type="radio" name="source" value="online"> Online</label>
+
+            <p><strong>What are you interested in?</strong></p>
+            <label><input type="checkbox" name="interest" value="fruits"> Fruits</label>
+            <label><input type="checkbox" name="interest" value="vegetables"> Vegetables</label>
+            <label><input type="checkbox" name="interest" value="grains"> Grains</label>
+            <label><input type="checkbox" name="interest" value="dairy"> Dairy</label>
+
+            <input type="submit" value="Send">
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 FreshMart Grocery | Eat Fresh, Live Healthy</p>
+    </footer>
+</body>
+</html>
